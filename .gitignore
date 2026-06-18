@@ -1,0 +1,34 @@
+# OS and editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Environment files commonly containing credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Authentication and package-manager credentials
+.netrc
+.npmrc
+.pypirc
+credentials.json
+secrets.*
+
+# Private keys and certificates with private material
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Infrastructure state can contain plaintext secrets
+*.tfstate
+*.tfstate.*
+crash.log
+
