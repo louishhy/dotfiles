@@ -1,0 +1,9 @@
+{
+  "Python Triple-quoted String": {
+    "prefix": "qqq",
+    "body": [
+      "\"\"\"$0\"\"\""
+    ],
+    "description": "Python triple-quoted string"
+  }
+}
